@@ -2,8 +2,9 @@
    the long page's Themes section and its National Priority cards.
 
    The page follows the theme's SID source document: why QF focuses on the
-   theme, how it contributes to Qatar's national priorities, QF's
-   achievements (the stories) and how QF is making a difference. Content is
+   theme, how it contributes to Qatar's national priorities and QF's
+   achievements (the stories). Since 2026-12-06 "How QF is making a
+   difference" is folded into Achievements and its section is hidden. Content is
    v4-sid-data.js via v4-pages-data.js; the monthly stories are data.js.
    Nav behaviour and the theme gradients follow v4-long.js. Version B
    (v4-theme-b.html, data-variant="b") shows each achievement's initiatives
