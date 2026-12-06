@@ -450,8 +450,10 @@
   /* Land on a story from the long page (…#s-arabic-language-preservation)
      once the page exists; a "difference" card opens its evidence on arrival. */
   function landOnHash() {
-    const t = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    let t = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
     if (!t) return;
+    // a link into a hidden section (Making a difference, for now) lands on Achievements
+    if (t.closest('[hidden]')) t = document.getElementById('achievements');
     const more = t.classList.contains('dx') && $('details', t);
     if (more) more.open = true;
     const navH = parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 63;
@@ -463,7 +465,7 @@
   buildWhy();
   buildPriorities();
   ({ a: buildAchievements, b: buildAchievementsB, c: buildAchievementsC })[V]();
-  buildDifference();
+  buildDifference();   // still built: the section is hidden for now (2026-12-06), so links into it can fall back
   buildNotes();
   if ($('#st-grid')) buildStories();
   buildNext();

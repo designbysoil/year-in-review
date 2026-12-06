@@ -297,3 +297,6 @@ main:has(> .pg-next:last-child) + .pg-foot{border-top:0;padding-top:24px}
   .pg-foot ul{gap:16px 24px}
 }
 main:has(> .pg-next:last-child) + .pg-foot{padding-top:64px}
+
+/* a section switched off with the hidden attribute stays off, whatever its display */
+.pg-sec[hidden] { display: none !important; }

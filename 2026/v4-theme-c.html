@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Theme (version C) — YIR 2026</title>
-<meta name="description" content="A theme page of the 2026 Year in Review, version C: one card per achievement, each opening its story page, and the page's own section nav: why the theme matters, the national priorities it serves, QF’s achievements and the difference they make.">
+<meta name="description" content="A theme page of the 2026 Year in Review, version C: one card per achievement, each opening its story page, and the page's own section nav: why the theme matters, the national priorities it serves, and QF’s achievements.">
 <link rel="preload" href="fonts/QFSerif-VF.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/QF-VF.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="tokens.css">
@@ -53,7 +53,7 @@
       <a href="#why"><span>01</span>Why</a>
       <a href="#priorities"><span>02</span>National priorities</a>
       <a href="#achievements"><span>03</span>Achievements</a>
-      <a href="#difference"><span>04</span>Making a difference</a>
+      <!-- "Making a difference" is folded into Achievements and hidden for now (decided 2026-12-06) -->
     </div>
   </nav>
 
@@ -84,15 +84,15 @@
   <section class="pg-sec pg-ach" id="achievements" data-bar="rgba(238,233,222,.94)" data-tone="dark" aria-labelledby="ach-h">
     <header class="pg-sec-head">
       <p class="pg-num">03</p>
-      <h2 class="pg-h2" id="ach-h">What are QF’s achievements?</h2>
+      <h2 class="pg-h2" id="ach-h">Achievements</h2>
       <p class="pg-note" id="ach-sub"></p>
     </header>
     <!-- one card per achievement (the long page's story card); each opens its story page -->
     <ul class="st-grid" id="pg-index" role="list"></ul>
   </section>
 
-  <!-- 04 · Making a difference -->
-  <section class="pg-sec pg-diff" id="difference" data-bar="rgba(238,233,222,.94)" data-tone="dark" aria-labelledby="diff-h">
+  <!-- 04 · Making a difference: folded into Achievements and hidden for now (2026-12-06). Remove `hidden` to bring it back. -->
+  <section class="pg-sec pg-diff" id="difference" hidden data-bar="rgba(238,233,222,.94)" data-tone="dark" aria-labelledby="diff-h">
     <header class="pg-sec-head">
       <p class="pg-num">04</p>
       <h2 class="pg-h2" id="diff-h">How is QF making a difference?</h2>
